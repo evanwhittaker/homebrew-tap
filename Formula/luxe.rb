@@ -1,25 +1,25 @@
 class Luxe < Formula
   desc "A coding agent for your terminal."
   homepage "https://luxe.dev"
-  version "0.2.0"
+  version "0.2.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/evanwhittaker/luxe/releases/download/v0.2.0/luxe-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "44ea9f2ccf9d2297a1f4fa393b99f74ac7af45accd30e2e830dc39531f9882fd"
+      url "https://github.com/evanwhittaker/luxe/releases/download/v0.2.1/luxe-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "010aac399a9171e8011b1cdb0d7093701c3967a011ba8f35708dd34cc34e9d13"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/evanwhittaker/luxe/releases/download/v0.2.0/luxe-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "145fa1f04a4edde48f4cc48271c76caafa339436f99557978fadf9cd968d99c3"
+      url "https://github.com/evanwhittaker/luxe/releases/download/v0.2.1/luxe-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "cc6d8a9a3ce8a8902f13212ff1cba5a7c1c7d8e64e1916f9c42edb2338c4d97e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/evanwhittaker/luxe/releases/download/v0.2.0/luxe-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4e15feabc21b6413985e9c3a26e9b322789be1bae3cad5aafde15952eb292864"
+      url "https://github.com/evanwhittaker/luxe/releases/download/v0.2.1/luxe-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "41260fbfb0246acfa19b9268917fd2cf9f6ac165f70fa1eb884d0a1638b34a21"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/evanwhittaker/luxe/releases/download/v0.2.0/luxe-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3ad942eca9725905dc3e735c0d3673e5c6e3ed9a5fe0994e5556398d1caf8dea"
+      url "https://github.com/evanwhittaker/luxe/releases/download/v0.2.1/luxe-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f44903fec4990877fcd0cb1973e2d3daf9ac0bb4c63e281c971d0836c91992b0"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
